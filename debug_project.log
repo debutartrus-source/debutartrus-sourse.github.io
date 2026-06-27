@@ -1,0 +1,409 @@
+2026-03-12 16:29:40 - === НАЧАЛО СОХРАНЕНИЯ ===
+2026-03-12 16:29:40 - ID пользователя: 3
+2026-03-12 16:29:40 - Входные данные: Array
+(
+    [action] => create
+    [id] => 
+    [project_name] => Мое резюме 2026
+    [template_id] => resume-3
+    [template_type] => resume
+    [data] => Array
+        (
+            [fullname] => Иванов Иван Иванович
+            [position] => Senior Frontend Developer
+            [summary] => Frontend-разработчик с 6-летним опытом создания современных веб-приложений. Специализируюсь на React и TypeScript. Участвовал в разработке 15+ коммерческих проектов, включая интернет-магазины, личные кабинеты и CRM-системы. Постоянно изучаю новые технологии и следующие тренды в веб-разработке.
+            [experience] => Array
+                (
+                    [0] => Разработка архитектуры фронтенда для крупного интернет-магазина с 5000+ товаров. Оптимизация производительности, увеличение скорости загрузки на 40%. Наставничество для 3 junior-разработчиков.
+                    [1] => Создание SPA-приложений на React. Интеграция с REST API, разработка UI-компонентов. Участие в код-ревью и планировании спринтов.
+                )
+
+            [education] => Array
+                (
+                    [0] => Курсы "React Developer" — Яндекс.Практикум (2020)
+                )
+
+            [skills] => Array
+                (
+                    [0] => React / Next.js
+                    [1] => TypeScript / JavaScript
+                    [2] => Node.js 
+                    [3] => HTML5 / CSS3 / SCSS
+                )
+
+            [languages] => Array
+                (
+                    [0] => Русский(носитель)
+                    [1] => Английский(С1)
+                )
+
+            [achievements] => Array
+                (
+                    [0] => Победитель хакатона "Цифровой прорыв" (2023)
+                    [1] => Автор 5 статей на Habr по оптимизации React-приложений
+                )
+
+        )
+
+    [is_public] => 1
+)
+
+2026-03-12 16:29:40 - Шаблон найден: Array
+(
+    [id] => 9
+)
+
+2026-03-12 16:29:40 - Создание нового проекта
+2026-03-12 16:29:40 - Project::create - начало
+2026-03-12 16:29:40 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 9
+    [project_name] => Мое резюме 2026
+    [project_slug] => moe-rezyume-2026
+    [data] => {"fullname":"Иванов Иван Иванович","position":"Senior Frontend Developer","summary":"Frontend-разработчик с 6-летним опытом создания современных веб-приложений. Специализируюсь на React и TypeScript. Участвовал в разработке 15+ коммерческих проектов, включая интернет-магазины, личные кабинеты и CRM-системы. Постоянно изучаю новые технологии и следующие тренды в веб-разработке.","experience":["Разработка архитектуры фронтенда для крупного интернет-магазина с 5000+ товаров. Оптимизация производительности, увеличение скорости загрузки на 40%. Наставничество для 3 junior-разработчиков.","Создание SPA-приложений на React. Интеграция с REST API, разработка UI-компонентов. Участие в код-ревью и планировании спринтов."],"education":["Курсы \"React Developer\" — Яндекс.Практикум (2020)"],"skills":["React \/ Next.js","TypeScript \/ JavaScript","Node.js ","HTML5 \/ CSS3 \/ SCSS"],"languages":["Русский(носитель)","Английский(С1)"],"achievements":["Победитель хакатона \"Цифровой прорыв\" (2023)","Автор 5 статей на Habr по оптимизации React-приложений"]}
+    [is_public] => 1
+    [created_at] => 2026-03-12 16:29:40
+    [updated_at] => 2026-03-12 16:29:40
+)
+
+2026-03-12 16:29:40 - ========== НАЧАЛО Database::insert ==========
+2026-03-12 16:29:40 - Таблица: projects
+2026-03-12 16:29:40 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 9
+    [project_name] => Мое резюме 2026
+    [project_slug] => moe-rezyume-2026
+    [data] => {"fullname":"Иванов Иван Иванович","position":"Senior Frontend Developer","summary":"Frontend-разработчик с 6-летним опытом создания современных веб-приложений. Специализируюсь на React и TypeScript. Участвовал в разработке 15+ коммерческих проектов, включая интернет-магазины, личные кабинеты и CRM-системы. Постоянно изучаю новые технологии и следующие тренды в веб-разработке.","experience":["Разработка архитектуры фронтенда для крупного интернет-магазина с 5000+ товаров. Оптимизация производительности, увеличение скорости загрузки на 40%. Наставничество для 3 junior-разработчиков.","Создание SPA-приложений на React. Интеграция с REST API, разработка UI-компонентов. Участие в код-ревью и планировании спринтов."],"education":["Курсы \"React Developer\" — Яндекс.Практикум (2020)"],"skills":["React \/ Next.js","TypeScript \/ JavaScript","Node.js ","HTML5 \/ CSS3 \/ SCSS"],"languages":["Русский(носитель)","Английский(С1)"],"achievements":["Победитель хакатона \"Цифровой прорыв\" (2023)","Автор 5 статей на Habr по оптимизации React-приложений"]}
+    [is_public] => 1
+    [created_at] => 2026-03-12 16:29:40
+    [updated_at] => 2026-03-12 16:29:40
+)
+
+2026-03-12 16:29:40 - SQL запрос: INSERT INTO `projects` (`user_id`, `template_id`, `project_name`, `project_slug`, `data`, `is_public`, `created_at`, `updated_at`) 
+                VALUES (:user_id, :template_id, :project_name, :project_slug, :data, :is_public, :created_at, :updated_at)
+2026-03-12 16:29:40 - Успешно вставлено, ID: 3
+2026-03-12 16:29:40 - ========== КОНЕЦ Database::insert ==========
+2026-03-12 16:29:40 - Результат создания: Array
+(
+    [id] => 3
+    [slug] => moe-rezyume-2026
+)
+
+2026-03-12 16:29:40 - === КОНЕЦ ===
+2026-03-12 19:03:16 - === НАЧАЛО СОХРАНЕНИЯ ===
+2026-03-12 19:03:16 - ID пользователя: 3
+2026-03-12 19:03:16 - Входные данные: Array
+(
+    [action] => create
+    [id] => 
+    [project_name] => qwerty
+    [template_id] => resume-6
+    [template_type] => resume
+    [data] => Array
+        (
+            [fullname] => qwerty
+            [position] => 1123456
+            [summary] => qwertyuiop[
+            [experience] => Array
+                (
+                    [0] => 111111111111111111111111111111
+                    [1] => 11111111111111111111111111
+                )
+
+            [education] => Array
+                (
+                    [0] => feeeeeeeeeeeeeeeeeeeeeeeeeeeeeefffffffffffffffff
+                )
+
+            [skills] => Array
+                (
+                    [0] => qqq
+                    [1] => qqq
+                    [2] => yyy
+                )
+
+            [achievements] => Array
+                (
+                    [0] => eeeeeeeeeeeee
+                    [1] => yyyyyyyyyyyyyyy
+                )
+
+        )
+
+    [is_public] => 0
+)
+
+2026-03-12 19:03:16 - Шаблон найден: Array
+(
+    [id] => 12
+)
+
+2026-03-12 19:03:16 - Создание нового проекта
+2026-03-12 19:03:16 - Project::create - начало
+2026-03-12 19:03:16 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 12
+    [project_name] => qwerty
+    [project_slug] => qwerty
+    [data] => {"fullname":"qwerty","position":"1123456","summary":"qwertyuiop[","experience":["111111111111111111111111111111","11111111111111111111111111"],"education":["feeeeeeeeeeeeeeeeeeeeeeeeeeeeeefffffffffffffffff"],"skills":["qqq","qqq","yyy"],"achievements":["eeeeeeeeeeeee","yyyyyyyyyyyyyyy"]}
+    [is_public] => 0
+    [created_at] => 2026-03-12 19:03:16
+    [updated_at] => 2026-03-12 19:03:16
+)
+
+2026-03-12 19:03:16 - ========== НАЧАЛО Database::insert ==========
+2026-03-12 19:03:16 - Таблица: projects
+2026-03-12 19:03:16 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 12
+    [project_name] => qwerty
+    [project_slug] => qwerty
+    [data] => {"fullname":"qwerty","position":"1123456","summary":"qwertyuiop[","experience":["111111111111111111111111111111","11111111111111111111111111"],"education":["feeeeeeeeeeeeeeeeeeeeeeeeeeeeeefffffffffffffffff"],"skills":["qqq","qqq","yyy"],"achievements":["eeeeeeeeeeeee","yyyyyyyyyyyyyyy"]}
+    [is_public] => 0
+    [created_at] => 2026-03-12 19:03:16
+    [updated_at] => 2026-03-12 19:03:16
+)
+
+2026-03-12 19:03:16 - SQL запрос: INSERT INTO `projects` (`user_id`, `template_id`, `project_name`, `project_slug`, `data`, `is_public`, `created_at`, `updated_at`) 
+                VALUES (:user_id, :template_id, :project_name, :project_slug, :data, :is_public, :created_at, :updated_at)
+2026-03-12 19:03:16 - Успешно вставлено, ID: 4
+2026-03-12 19:03:16 - ========== КОНЕЦ Database::insert ==========
+2026-03-12 19:03:16 - Результат создания: Array
+(
+    [id] => 4
+    [slug] => qwerty
+)
+
+2026-03-12 19:03:16 - === КОНЕЦ ===
+2026-03-12 19:04:58 - === НАЧАЛО СОХРАНЕНИЯ ===
+2026-03-12 19:04:58 - ID пользователя: 3
+2026-03-12 19:04:58 - Входные данные: Array
+(
+    [action] => create
+    [id] => 
+    [project_name] => 333333333333
+    [template_id] => business-card-3
+    [template_type] => business-card
+    [data] => Array
+        (
+            [fullname] => 1234567
+            [position] => 1234567
+            [company] => 234567
+            [phone] => 344444
+            [email] => 33333333333333
+            [instagram] => 3333333
+            [telegram] => 
+            [github] => 
+        )
+
+    [is_public] => 1
+)
+
+2026-03-12 19:04:58 - Шаблон найден: Array
+(
+    [id] => 3
+)
+
+2026-03-12 19:04:58 - Создание нового проекта
+2026-03-12 19:04:58 - Project::create - начало
+2026-03-12 19:04:58 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 3
+    [project_name] => 333333333333
+    [project_slug] => 333333333333
+    [data] => {"fullname":"1234567","position":"1234567","company":"234567","phone":"344444","email":"33333333333333","instagram":"3333333","telegram":"","github":""}
+    [is_public] => 1
+    [created_at] => 2026-03-12 19:04:58
+    [updated_at] => 2026-03-12 19:04:58
+)
+
+2026-03-12 19:04:58 - ========== НАЧАЛО Database::insert ==========
+2026-03-12 19:04:58 - Таблица: projects
+2026-03-12 19:04:58 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 3
+    [project_name] => 333333333333
+    [project_slug] => 333333333333
+    [data] => {"fullname":"1234567","position":"1234567","company":"234567","phone":"344444","email":"33333333333333","instagram":"3333333","telegram":"","github":""}
+    [is_public] => 1
+    [created_at] => 2026-03-12 19:04:58
+    [updated_at] => 2026-03-12 19:04:58
+)
+
+2026-03-12 19:04:58 - SQL запрос: INSERT INTO `projects` (`user_id`, `template_id`, `project_name`, `project_slug`, `data`, `is_public`, `created_at`, `updated_at`) 
+                VALUES (:user_id, :template_id, :project_name, :project_slug, :data, :is_public, :created_at, :updated_at)
+2026-03-12 19:04:58 - Успешно вставлено, ID: 5
+2026-03-12 19:04:58 - ========== КОНЕЦ Database::insert ==========
+2026-03-12 19:04:58 - Результат создания: Array
+(
+    [id] => 5
+    [slug] => 333333333333
+)
+
+2026-03-12 19:04:58 - === КОНЕЦ ===
+2026-03-12 19:27:27 - === НАЧАЛО СОХРАНЕНИЯ ===
+2026-03-12 19:27:27 - ID пользователя: 3
+2026-03-12 19:27:27 - Входные данные: Array
+(
+    [action] => create
+    [id] => 
+    [project_name] => аооаоао
+    [template_id] => resume-2
+    [template_type] => resume
+    [data] => Array
+        (
+            [fullname] => 111111111111111111111
+            [position] => 11111111111111111111111
+            [summary] => 1111111111111111111111111
+            [portfolio] => 11111111111111
+            [experience] => Array
+                (
+                    [0] => 11111111111111111
+                )
+
+            [skills] => Array
+                (
+                    [0] => 1111111111111111111
+                )
+
+            [projects] => Array
+                (
+                    [0] => 1111111111111111111
+                )
+
+            [certificates] => Array
+                (
+                    [0] => 111111111111111111111111
+                )
+
+        )
+
+    [is_public] => 1
+)
+
+2026-03-12 19:27:27 - Шаблон найден: Array
+(
+    [id] => 8
+)
+
+2026-03-12 19:27:27 - Создание нового проекта
+2026-03-12 19:27:27 - Project::create - начало
+2026-03-12 19:27:27 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 8
+    [project_name] => аооаоао
+    [project_slug] => aooaoao
+    [data] => {"fullname":"111111111111111111111","position":"11111111111111111111111","summary":"1111111111111111111111111","portfolio":"11111111111111","experience":["11111111111111111"],"skills":["1111111111111111111"],"projects":["1111111111111111111"],"certificates":["111111111111111111111111"]}
+    [is_public] => 1
+    [created_at] => 2026-03-12 19:27:27
+    [updated_at] => 2026-03-12 19:27:27
+)
+
+2026-03-12 19:27:27 - ========== НАЧАЛО Database::insert ==========
+2026-03-12 19:27:27 - Таблица: projects
+2026-03-12 19:27:27 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 8
+    [project_name] => аооаоао
+    [project_slug] => aooaoao
+    [data] => {"fullname":"111111111111111111111","position":"11111111111111111111111","summary":"1111111111111111111111111","portfolio":"11111111111111","experience":["11111111111111111"],"skills":["1111111111111111111"],"projects":["1111111111111111111"],"certificates":["111111111111111111111111"]}
+    [is_public] => 1
+    [created_at] => 2026-03-12 19:27:27
+    [updated_at] => 2026-03-12 19:27:27
+)
+
+2026-03-12 19:27:27 - SQL запрос: INSERT INTO `projects` (`user_id`, `template_id`, `project_name`, `project_slug`, `data`, `is_public`, `created_at`, `updated_at`) 
+                VALUES (:user_id, :template_id, :project_name, :project_slug, :data, :is_public, :created_at, :updated_at)
+2026-03-12 19:27:27 - Успешно вставлено, ID: 6
+2026-03-12 19:27:27 - ========== КОНЕЦ Database::insert ==========
+2026-03-12 19:27:27 - Результат создания: Array
+(
+    [id] => 6
+    [slug] => aooaoao
+)
+
+2026-03-12 19:27:27 - === КОНЕЦ ===
+2026-05-18 09:47:36 - === НАЧАЛО СОХРАНЕНИЯ ===
+2026-05-18 09:47:36 - ID пользователя: 3
+2026-05-18 09:47:36 - Входные данные: Array
+(
+    [action] => create
+    [id] => 
+    [project_name] => 18.05
+    [template_id] => resume-4
+    [template_type] => resume
+    [data] => Array
+        (
+            [fullname] => РОман РОман
+            [position] => разработчик игр
+            [summary] => обо мне иашытаыфваигф вафуатшцивф ифушаоциа игфуацтд
+            [experience] => Array
+                (
+                    [0] => есть
+                    [1] => работал
+                )
+
+            [education] => Array
+                (
+                    [0] => имееется
+                )
+
+            [skills] => Array
+                (
+                    [0] => 1
+                    [1] => 1
+                    [2] => 1
+                    [3] => 1
+                )
+
+            [certificates] => Array
+                (
+                    [0] => тоже есть
+                    [1] => еееееееее
+                )
+
+            [awards] => Array
+                (
+                    [0] => есть награды
+                    [1] => ееееееееееее
+                )
+
+        )
+
+    [is_public] => 1
+)
+
+2026-05-18 09:47:36 - Шаблон найден: Array
+(
+    [id] => 10
+)
+
+2026-05-18 09:47:36 - Создание нового проекта
+2026-05-18 09:47:36 - Project::create - начало
+2026-05-18 09:47:36 - Данные для вставки: Array
+(
+    [user_id] => 3
+    [template_id] => 10
+    [project_name] => 18.05
+    [project_slug] => 18-05
+    [data] => {"fullname":"РОман РОман","position":"разработчик игр","summary":"обо мне иашытаыфваигф вафуатшцивф ифушаоциа игфуацтд","experience":["есть","работал"],"education":["имееется"],"skills":["1","1","1","1"],"certificates":["тоже есть","еееееееее"],"awards":["есть награды","ееееееееееее"]}
+    [is_public] => 1
+    [created_at] => 2026-05-18 09:47:36
+    [updated_at] => 2026-05-18 09:47:36
+)
+
+2026-05-18 09:47:36 - Результат создания: Array
+(
+    [id] => 7
+    [slug] => 18-05
+)
+
+2026-05-18 09:47:36 - === КОНЕЦ ===

@@ -1,0 +1,54 @@
+{
+  "business-card": [
+    {
+      "id": "business-card-1",
+      "name": "Классическая визитка",
+      "path": "templates/business-card/template1.json",
+      "description": "Строгий дизайн с местом для всех контактов"
+    },
+    {
+      "id": "business-card-2",
+      "name": "Профессиональная",
+      "path": "templates/business-card/template2.json",
+      "description": "С акцентом на навыки и компетенции"
+    },
+    {
+      "id": "business-card-3",
+      "name": "Креативная",
+      "path": "templates/business-card/template3.json",
+      "description": "Яркий дизайн для творческих профессий"
+    },
+    {
+      "id": "business-card-4",
+      "name": "Корпоративная",
+      "path": "templates/business-card/template4.json",
+      "description": "Для руководителей и бизнес-профессионалов"
+    }
+  ],
+  "resume": [
+    {
+      "id": "resume-1",
+      "name": "Минималистичное резюме",
+      "path": "templates/resume/template1.json",
+      "description": "Чистый, современный дизайн"
+    },
+    {
+      "id": "resume-2",
+      "name": "Креативное резюме",
+      "path": "templates/resume/template2.json",
+      "description": "Для дизайнеров и творческих специалистов"
+    },
+    {
+      "id": "resume-3",
+      "name": "Профессиональное резюме",
+      "path": "templates/resume/template3.json",
+      "description": "Классический формат для серьезных позиций"
+    },
+    {
+      "id": "resume-4",
+      "name": "Компактное резюме",
+      "path": "templates/resume/template4.json",
+      "description": "Вся информация на одной странице"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /vendor/
+Disallow: /temp/
+Disallow: /admin/
+Disallow: /*.php$
+Disallow: /export-pdf.php
+Disallow: /preview.php
+Disallow: /save_project.php
+Disallow: /test-*.php
+
+# Указание на Sitemap
+Sitemap: https://cvortex.ru/sitemap.xml
+
+# Для SEO-ботов
+Host: https://cvortex.ru
