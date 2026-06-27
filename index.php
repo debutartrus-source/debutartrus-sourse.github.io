@@ -1,3 +1,5 @@
+git fetch origin
+git checkout 1-первый-проект-сайт-конструктор-резюме-и-визиток
 <?php
 require_once 'includes/config.php';
 // Мета-теги для SEO
